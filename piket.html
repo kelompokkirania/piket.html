@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jadwal Piket Kelas</title>
+
+<style>
+body {
+    margin: 0;
+    padding: 20px;
+    font-family: "Comic Sans MS", cursive;
+    background-color: #f6e7d8;
+    background-image:
+        radial-gradient(#c9a27c 2px, transparent 2px),
+        radial-gradient(#c9a27c 2px, transparent 2px);
+    background-position: 0 0, 25px 25px;
+    background-size: 50px 50px;
+}
+
+h1 {
+    text-align: center;
+    color: #6b4f3f;
+    margin-bottom: 25px;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+    max-width: 900px;
+    margin: auto;
+}
+
+.day-box {
+    background-color: #fff7ec;
+    border: 6px solid #d2b48c;
+    border-radius: 18px;
+    padding: 15px 18px 20px;
+    box-shadow: 0 6px 10px rgba(0,0,0,0.12);
+    position: relative;
+}
+
+/* Paw print */
+.day-box::after {
+    content: "🐾";
+    position: absolute;
+    bottom: 8px;
+    right: 12px;
+    font-size: 22px;
+    opacity: 0.6;
+}
+
+/* Cat icon */
+.day-box::before {
+    content: "🐱";
+    position: absolute;
+    top: -18px;
+    right: -10px;
+    font-size: 34px;
+}
+
+.day-title {
+    font-size: 20px;
+    font-weight: bold;
+    color: #6b4f3f;
+    margin-bottom: 8px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.day-title span {
+    font-size: 18px;
+}
+
+ol {
+    padding-left: 20px;
+    margin: 0;
+    color: #4b3a2f;
+    font-size: 14px;
+}
+
+li {
+    margin-bottom: 4px;
+}
+
+/* Chocolate decoration */
+.choco {
+    position: fixed;
+    font-size: 28px;
+    opacity: 0.6;
+}
+
+.c1 { top: 20px; left: 20px; }
+.c2 { bottom: 30px; right: 25px; }
+.c3 { top: 50%; left: 5px; }
+
+</style>
+</head>
+
+<body>
+
+<div class="choco c1">🍫</div>
+<div class="choco c2">🍪</div>
+<div class="choco c3">🧸</div>
+
+<h1>Jadwal Piket Kelas</h1>
+
+<div class="container">
+
+<div class="day-box">
+    <div class="day-title">🐾 Senin</div>
+    <ol>
+        <li>Sipa</li>
+        <li>Siti</li>
+        <li>Desyifa</li>
+        <li>Septi</li>
+        <li>Eka</li>
+        <li>Melvin</li>
+        <li>Fatran</li>
+        <li>Yusuf</li>
+        <li>Akhdan</li>
+        <li>Ismail</li>
+    </ol>
+</div>
+
+<div class="day-box">
+    <div class="day-title">🐾 Selasa</div>
+    <ol>
+        <li>Clara</li>
+        <li>Dina</li>
+        <li>Najmi</li>
+        <li>Indri</li>
+        <li>Wulan</li>
+        <li>Ramdani</li>
+        <li>Akbar</li>
+        <li>Diko</li>
+        <li>Thesar</li>
+    </ol>
+</div>
+
+<div class="day-box">
+    <div class="day-title">🐾 Rabu</div>
+    <ol>
+        <li>Alfira</li>
+        <li>Afni</li>
+        <li>Ervina</li>
+        <li>Richie</li>
+        <li>Rizki</li>
+        <li>Arif</li>
+        <li>Salman</li>
+        <li>Ezra</li>
+    </ol>
+</div>
+
+<div class="day-box">
+    <div class="day-title">🐾 Kamis</div>
+    <ol>
+        <li>Nova</li>
+        <li>Alya</li>
+        <li>Mila</li>
+        <li>Nadila</li>
+        <li>Faliq</li>
+        <li>Mufid</li>
+        <li>Wahyu</li>
+        <li>Ramdan</li>
+        <li>Fitra</li>
+    </ol>
+</div>
+
+<div class="day-box">
+    <div class="day-title">🐾 Jum'at</div>
+    <ol>
+        <li>Chintya</li>
+        <li>Kirania</li>
+        <li>Keyla</li>
+        <li>Flauren</li>
+        <li>Rhayen</li>
+        <li>Rafa</li>
+        <li>Evan</li>
+        <li>Ayi</li>
+        <li>Rapi</li>
+    </ol>
+</div>
+
+</div>
+
+</body>
+</html>
